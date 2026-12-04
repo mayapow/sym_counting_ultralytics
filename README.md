@@ -3,7 +3,6 @@
 #Script by Maya Powell
 #Created: November 4th, 2025
 #Last edited: September 10th, 2026
-#Created using the help of generative AI - Claude Sonnet 4.5
 
 # General information
 1. These scripts are created for processing hemocytometer images of coral symbiont cells to generate accurate cell counts
@@ -312,3 +311,4 @@ For spatial training eval (e.g. eval_spatial_training_2Sept2026.csv)
 | `diff`      | Signed difference between predicted and actual counts (`pred - actual`)                                        | count             |   |       |
 | `tol_px`    | The matching tolerance used for spatial pairing, in **pixels** (converted from your `--match_um` if specified) | pixels            |   |       |
 
+#This script was Created using the help of generative AI - Claude Sonnet 4.5
